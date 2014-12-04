@@ -1,3 +1,15 @@
-Welcome to the staffnet2 wiki!
+Welcome to the Staffnet2 Wiki!
 
-This is the home page.
+New to Staffnet?  Start with some of the articles below:
+
+#### Staffnet Components:
+  * Supporters
+  * Donations
+  * Payments
+  * Shifts
+  * Employees
+  * Users
+
+---
+#### Workflow
+  * Doing Data Entry
