@@ -1,4 +1,4 @@
-Welcome to the Staffnet2 Wiki!
+Welcome to the [Staffnet2](https://github.com/cdale77/staffnet2/wiki/Staffnet2) Wiki!
 
 New to Staffnet?  Start with some of the articles below:
 
