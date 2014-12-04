@@ -14,4 +14,4 @@ To access a particular supporter record, follow these steps:
       * "equals" will return any record in the chosen field that is exactly what you search, and IS case sensitive.
   5. When your search has returned the person you want, follow step 2a.
 
-  Alternatively, if you know the Supporter ID, you can go to their Supporter Profile by entering it in this URL: https<nolink>://staffnet2.herokuapp.com/admin/supporters/[supporter_id_number]
+Alternatively, if you know the Supporter ID, you can go to their Supporter Profile by entering it in this URL: https<nolink>://staffnet2.herokuapp.com/admin/supporters/[supporter_id_number]
