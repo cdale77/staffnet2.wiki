@@ -3,7 +3,7 @@ Welcome to the [Staffnet2](https://github.com/cdale77/staffnet2/wiki/Staffnet2) 
 New to Staffnet?  Start with some of the articles below:
 
 #### Staffnet Components:
-  * Supporters
+  * [Supporters](https://github.com/cdale77/staffnet2/wiki/Supporter)
   * Donations
   * Payments
   * Shifts
