@@ -1,4 +1,4 @@
-A *supporter* is a record that refers to someone that has shown support for our organization or campaign.  A person should have a Supporter record entered in Staffnet if they have made a donation, offered to volunteer, or wants to be put on our email list.  A *member* is a supporter that has made a donation of at least $5.
+A *supporter* is a record that refers to someone that has shown support for our organization or campaign.  A person should have a Supporter record entered in Staffnet if they have made a [donation](https://github.com/cdale77/staffnet2/wiki/Donations), offered to volunteer, or wants to be put on our email list.  A *member* is a supporter that has made a donation of at least $5.
 
 #### Accessing Supporters
 To access a particular supporter record, follow these steps:
