@@ -1,0 +1,1 @@
+A donation is a record that indicates an instance when a supporter makes a financial contribution to our organization.  Donations can come from a variety of sources (e.g., the field canvass or through our website), and can take many forms (cash, check, credit/debit card).
