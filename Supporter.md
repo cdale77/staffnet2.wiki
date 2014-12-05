@@ -5,9 +5,9 @@ To access a particular supporter record, follow these steps:
   1. Click the "Supporters" tab at the top of the page
   2. Click the "All Supporters" button
     * Note: The "All Supporters" page lists 4 pages of the most recent Supporters
-      1. If you can find the supporter you want in this list, click "details" on the right side of that supporter's row to go to their Supporter Profile, or click "edit" to go to their "Edit supporter" page.
+      * If you can find the supporter you want in this list, click "details" on the right side of that supporter's row to go to their Supporter Profile, or click "edit" to go to their "Edit supporter" page.
   3. Search for the supporter you want:
-    1. Click the left drop-down menu at the top to select which field you want to search by.  "Last Name" is typically the best way to find someone.
+    * Click the left drop-down menu at the top to select which field you want to search by.  "Last Name" is typically the best way to find someone.
       * For people with common last names, you can click "Add condition" to narrow your search further, e.g. searching by both last and first name.
   4. Click the drop-down menu in the middle to select the specificity of your search.
       * "contains" will return any record in the chosen field that contains what you searched, and is not case sensitive.  e.g., searching last names that contain "Li" will return someone with the last name "Elise."
