@@ -9,7 +9,3 @@ New to Staffnet?  Start with some of the articles below:
   * Shifts
   * Employees
   * Users
-
----
-#### Workflow
-  * Doing Data Entry
