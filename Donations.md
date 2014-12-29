@@ -33,7 +33,7 @@ If you know that the donation you seek is attached to a particular shift, then y
 ##### Finding the Associated Supporter
 Similarly, if you know that the donation belongs to a particular supporter, you can access the donation by finding that supporter.
 
-Alternatively, if you know the Donation ID, you can go to the donation profile by entering it in this URL: https<nolink>://staffnet2.herokuapp.com/admin/donations/[supporter_id_number]
+Alternatively, if you know the Donation ID, you can go to the donation profile by entering it in this URL: https<nolink>://staffnet2.herokuapp.com/admin/donations/[donation_id_number]
 
 #### Creating a New Donation
 To create a new donation, you must first have a Supporter record to whom that donation will belong.  If that supporter is not yet in Staffnet, it must be created before the donation can be entered.  On the Supporter Page of the supporter making the donation, click the "New donation" button on the right side of the page.  Enter the appropriate information, and then click the blue "Create Donation" button at the bottom.
