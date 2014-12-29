@@ -11,7 +11,7 @@ A *donation* is a record that indicates an instance when a supporter makes a fin
 * Source - Under what setting the donation was made
   * E.g., over a phone interaction, from an event
 
-##### Accessing Donations
+#### Accessing Donations
 There are 3 primary ways to access donations: finding the donation itself, finding the associated shift, or finding the associated supporter.
 
 ##### Finding the Donation Itself
@@ -26,3 +26,9 @@ There are 3 primary ways to access donations: finding the donation itself, findi
       * "contains" will return any record in the chosen field that contains what you searched, and is not case sensitive.
       * "equals" will return any record in the chosen field that is exactly what you search, and IS case sensitive.
   5. When your search has returned the donation you want, click either "details" or "edit" to enter the appropriate page.
+
+##### Finding the Associated Shift
+If you know that the donation you seek is attached to a particular shift, then you can access the donation by finding that shift.
+
+##### Finding the Associated Supporter
+Similarly, if you know that the donation belongs to a particular supporter, you can access the donation by finding that supporter.
