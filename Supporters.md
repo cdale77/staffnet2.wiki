@@ -1,4 +1,4 @@
-A *supporter* is a record that refers to someone that has shown support for our organization or campaign.  A person should have a Supporter record entered in Staffnet if they have made a [donation](https://github.com/cdale77/staffnet2/wiki/Donations), offered to volunteer, or wants to be put on our email list.  A *member* is a supporter that has made a donation of at least $5.
+A *supporter* is a record that refers to someone that has shown support for our organization or campaign.  A person should have a Supporter record entered in Staffnet if they have made a [donation](https://github.com/cdale77/staffnet2/wiki/Donations), offered to volunteer, or wants to be put on our email list.
 
 #### Accessing Supporters
 To access a particular supporter record, follow these steps:
@@ -30,6 +30,6 @@ Note: The "New supporter" and "Edit supporter" pages are arranged the exact same
   * "Volunteer" will provide a drop-down menu to indicate a supporter's volunteer level, as well as a checkbox to indicate a supporter wishes to be "kept informed"
   * "Alt email" will provide a space to fill in a secondary email address, e.g., the spouse's email
   * "Alt phone" will provide a space to fill in an additional phone number, e.g., a work phone
-* "Supporter type" categorizes our supporters and puts them in the appropriate list in Sendy.
+* "Supporter type" categorizes our supporters and puts them in the appropriate email list.
   * It is **crucial** to make sure that major donors are specified as such under "Supporter types"
 * "Source" indicates how we recruited that supporter, e.g., a street or door interaction
