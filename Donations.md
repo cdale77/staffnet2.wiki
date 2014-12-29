@@ -1,1 +1,28 @@
-A donation is a record that indicates an instance when a supporter makes a financial contribution to our organization.  Donations can come from a variety of sources (e.g., the field canvass or through our website), and can take many forms (cash, check, credit/debit card).
+A *donation* is a record that indicates an instance when a supporter makes a financial contribution to the organization.  Donations can come from a variety of sources, and can take many forms.  Staffnet is capable of logging nuanced information about each donation such as under what setting and with what medium the transaction was made.  Donations are made up of individual *payments*.
+
+#### Donation Components
+* Basic Information - The date the donation was made and the amount it was made for
+* Donation Type - The monetary medium the donation was made with
+  * E.g., Cash, Check, Credit Card
+* Sustainer Frequency - If the donation is a sustaining one, this indicates the frequency of each charge
+  * E.g., if a donor agrees to give $60 every three months, then the "Amount" is "60" while the "Sustainer Frequency" is "Quarterly."
+* Payment Profile - Indicates which credit card in Authorize.net the donation will be charged to
+* Notes - Any additional notes one may want to make about the donation
+* Source - Under what setting the donation was made
+  * E.g., over a phone interaction, from an event
+
+##### Accessing Donations
+There are 3 primary ways to access donations: finding the donation itself, finding the associated shift, or finding the associated supporter.
+
+##### Finding the Donation Itself
+  1. Click the "Donations" tab at the top of the page
+  2. Click the "All Donations" button
+    * Note: The "All Donations" page lists 4 pages of the most recent Donations
+      * If you can find the donation you want in this list, click "details" on the right side of that donation's row to go to the Donation Profile, or click "edit" to go to the "Edit donation" page.
+  3. Search for the donation you want:
+    * Click the left drop-down menu at the top to select which field you want to search by.
+      * Click "Add condition" to narrow your search further
+  4. Click the drop-down menu in the middle to select the specificity of your search.
+      * "contains" will return any record in the chosen field that contains what you searched, and is not case sensitive.
+      * "equals" will return any record in the chosen field that is exactly what you search, and IS case sensitive.
+  5. When your search has returned the donation you want, click either "details" or "edit" to enter the appropriate page.
