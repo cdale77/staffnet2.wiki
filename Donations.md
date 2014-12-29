@@ -1,4 +1,4 @@
-A *donation* is a record that indicates an instance when a supporter makes a financial contribution to the organization.  Donations can come from a variety of sources, and can take many forms.  Staffnet is capable of logging nuanced information about each donation such as under what setting and with what medium the transaction was made.  Donations are made up of individual *payments*.
+A *donation* is a record that indicates an instance when a [supporter](https://github.com/cdale77/staffnet2/wiki/Supporters) makes a financial contribution to the organization.  Donations can come from a variety of sources, and can take many forms.  Staffnet is capable of logging nuanced information about each donation such as under what setting and with what medium the transaction was made.  Donations are made up of individual *payments*.
 
 #### Donation Components
 * Basic Information - The date the donation was made and the amount it was made for
