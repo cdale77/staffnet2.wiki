@@ -12,7 +12,7 @@ To access a particular supporter record, follow these steps:
   4. Click the drop-down menu in the middle to select the specificity of your search.
       * "contains" will return any record in the chosen field that contains what you searched, and is not case sensitive.  e.g., searching last names that contain "Li" will return someone with the last name "Elise."
       * "equals" will return any record in the chosen field that is exactly what you search, and IS case sensitive.
-  5. When your search has returned the person you want, follow step 2a.
+  5. When your search has returned the person you want, click either "details" or "edit" to enter the appropriate page.
 
 Alternatively, if you know the Supporter ID, you can go to their profile by entering it in this URL: https<nolink>://staffnet2.herokuapp.com/admin/supporters/[supporter_id_number]
 
