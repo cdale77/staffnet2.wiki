@@ -5,7 +5,7 @@ New to Staffnet?  Start with some of the articles below:
 #### Staffnet Components:
   * [Supporters](https://github.com/cdale77/staffnet2/wiki/Supporters)
   * [Donations](https://github.com/cdale77/staffnet2/wiki/Donations)
-  * Payments
+  * [Payments](https://github.com/cdale77/staffnet2/wiki/Payments)
   * Shifts
   * Employees
   * Users
