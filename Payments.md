@@ -10,7 +10,7 @@ In both these cases, the only other way to capture the amount of money promised 
 * Basic Information - The name of the supporter that made the payment, the date, amount and source of the original donation
 * Amount - The actual amount of this particular payment
 * Type - The medium that the payment was made (e.g., cash, check or credit)
-* Payment Profile - Indicates which card in Authorize.net the payment was made with
+* [Payment Profile](https://github.com/cdale77/staffnet2/wiki/Payment-Profiles) - Indicates which card in Authorize.net the payment was made with
 * Auth code - The Authorization Code for the transaction within Authorize.net
 * CIM payment profile - The credit card profile on Authorize.net's end.  Is connected with the appropriate Staffnet Payment Profile
 * Supporter CIM ID - The ID number of the supporter's profile within Authorize.net
