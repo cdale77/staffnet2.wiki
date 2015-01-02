@@ -6,7 +6,7 @@ A *donation* is a record that indicates an instance when a [supporter](https://g
   * E.g., Cash, Check, Credit Card
 * Sustainer Frequency - If the donation is a sustaining one, this indicates the frequency of each charge
   * E.g., if a donor agrees to give $60 every three months, then the "Amount" is "60" while the "Sustainer Frequency" is "Quarterly."
-* Payment Profile - Indicates which credit card in Authorize.net the donation will be charged to
+* [Payment Profile](https://github.com/cdale77/staffnet2/wiki/Payment-Profiles) - Indicates which credit card in Authorize.net the donation will be charged to
 * Notes - Any additional notes one may want to make about the donation
 * Source - Under what setting the donation was made
   * E.g., over a phone interaction, from an event
