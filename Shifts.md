@@ -1,0 +1,1 @@
+A shift is a period, typically between 6-8 hours, of continuous work done by an employee.  Shifts help keep track of when an employee checks in and out for work, the type of work they did during the shift as well as their daily fundraising numbers.
