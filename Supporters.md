@@ -21,6 +21,8 @@ To create a new supporter, click the "Supporters" tab at the top and select "New
 
 Note: The "New supporter" and "Edit supporter" pages are arranged the exact same way, therefore, the instructions here can be applied to editing existing supporters as well.
 
+Additionally, creating a new Supporter in Staffnet will automatically create a new record in Authorize.net for that supporter.
+
 ##### Notes on the New/Edit Supporter Page
 * The only *required* field to fill out is the "Last name" field.  For supporters that did not give a last name, simply put "N/A" in the "Last name" field.  For anonymous donors, write "Anonymous" in the "Last name" field.
 * The row of buttons at the top of the form will reveal optional fields to fill out additional information.
