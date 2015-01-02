@@ -1,0 +1,6 @@
+A *payment profile* is used in Staffnet to charge the appropriate credit card for a supporter's credit card donation in Authorize.net.  Just as how creating a supporter in Staffnet will create a corresponding record in Authorize.net, creating a payment profile for a supporter will then generate a credit card profile for that supporter in Authorize as well.  Once a payment profile is created, it can then be reused for future donations, assuming that the credit card information does not change.
+
+#### Creating a New Payment Profile
+There are two cases when you can create a new payment profile, while creating a new donation or a new payment, and the process is the same for both pages.
+
+On the right side of the page, click "New profile."  Doing so creates a menu at the top of the page where you can enter the new credit card information.  Once the information is entered correctly, click "Create Payment profile" to save it (note that if you enter an invalid credit card number, Staffnet will inform you if you click away from the box).  Once the payment profile is created, you can select it in the "Payment profile" drop-down menu below to use it for your donation/payment.
